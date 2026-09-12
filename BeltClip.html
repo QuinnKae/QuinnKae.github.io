@@ -57,10 +57,7 @@
 	</header>
 
 	<p>
-		Many people are aware of the issue that arises when you wear pants with a waist size
-		several inches too large and a belt. Sure the belt keeps your pants up, but now all the extra fabric
-		bunches up in front of your pelvis. I used this problem as an opportunity to develop a solution. My
-		goal was to optimize the final design for affordable manufacturing. I believe I was able to achieve
+		My goal for this project was to optimize the final design for affordable mass manufacturing. I believe I was able to achieve
 		this with a simple two part design, one large plastic piece designed to be injection molded and a
 		simple metal wire serving as the clip. 
 	</p>
@@ -74,45 +71,56 @@
 	<div style="width: 50%; text-align: center;">After</div>
 </div>
 	<!-- Project Specifications -->
-	<h3 style="text-transform: none;">Project Specifications</h3>
+<h3 style="text-transform: none;">Project Specifications</h3>
 
-	<ul>
-		<li>
-			Must use as few parts as possible
-			<ul>
-				<li>
-					Must be optimized for manufacturing (injection molding and wire forming)
-				</li>
-			</ul>
-		</li>
+<ul>
+	<li>
+		Must use as few parts as possible
+		<ul>
+			<li>
+				Must be optimized for manufacturing (injection molding)
+				<ul>
+					<li>
+						Must avoid abrupt increases in thickness (reduces the risk of sink marks)
+					</li>
+					<li>
+						Must have the necessary draft angle on every vertical surface for mold extraction
+					</li>
+					<li>
+						Must have radiused internal corners (reduces stress concentrations and mold wear)
+					</li>
+				</ul>
+			</li>
+		</ul>
+	</li>
 
-		<li>
-			Must be universal (must work with different belts and pants)
-		</li>
+	<li>
+		Final product operate univerally across different belts and pants
+	</li>
 
-		<li>
-			Must be hidden behind the belt when in use
-		</li>
+	<li>
+		Must be hidden behind the belt when in use
+	</li>
 
-		<li>
-			Must be comfortable for the user
-		</li>
+	<li>
+		Must be comfortable for the user
+	</li>
 
-		<li>
-			Must remain operational after many use cycles
-		</li>
-	</ul>
+	<li>
+		Must remain operational after many use cycles
+	</li>
+</ul>
 
 	<!-- Design Overview -->
 	<h3 style="text-transform: none;">Design Overview</h3>
 
 	<p>
-		On one side, the plastic piece contains a compliant mechanism that slips onto, and secures
-		itself to, the leather part of the belt, meaning that the metal clip on the other side is hidden behind
+		The plastic componant contains a compliant mechanism on one side that slips over and secures
+		itself to the leather strap of the belt while the metal clip on the other side is hidden behind
 		the belt buckle. The metal clip is what secures the device to the pants, preventing the fabric from
-		slipping out from under the buckle and forming the infamous fabric protrusion. The holes for the metal clip are offset, effectively turning the
+		slipping out from under the buckle and bunching up underneath. The holes for the metal clip are offset, effectively turning the
 		single piece into its own spring. As you lift the clip, the ends move away from each other, loading
-		the wire with torsion, causing it to snap back into place.
+		the wire with torsion, causing it to snap back into place to secure the fabric.
 	</p>
 <video autoplay muted loop playsinline style="width: 70%; height: auto;">
 		<source src="images/clipsnap.mp4" type="video/mp4">
@@ -122,7 +130,7 @@
 
 	<p>
 		Drawing upon concepts learned in my Manufacturing Systems course, along with additional
-		research, I developed a manufacturing plan. All mold-release surfaces incorporate a 3° draft angle
+		research, I optimized design features for manufacturability. All mold-release surfaces incorporate a 3° draft angle
 		to ensure that the part can be removed from the mold. ABS will be chosen for its various properties
 		that make it well suited for compliant mechanisms (<a href="https://www.mdpi.com/2073-4360/16/3/394" target="_blank">source</a>),
 		such as its young’s modulus, fatigue resistance properties, etc. The metal clip will be made of 2mm
